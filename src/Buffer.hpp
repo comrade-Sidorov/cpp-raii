@@ -7,6 +7,8 @@ class Buffer
     public: 
         explicit Buffer(std::size_t size);
         ~Buffer();
+        
+        Buffer(const Buffer& other);
 
         std::size_t size()  const noexcept;
         unsigned char * data() noexcept;
