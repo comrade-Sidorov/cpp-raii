@@ -8,6 +8,8 @@ class Buffer
         explicit Buffer(std::size_t size);
         ~Buffer();
         
+
+        Buffer& operator=(const Buffer& other);
         Buffer(const Buffer& other);
 
         std::size_t size()  const noexcept;
